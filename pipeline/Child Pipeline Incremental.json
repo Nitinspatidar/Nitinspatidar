@@ -147,7 +147,8 @@
 									"TableName": {
 										"value": "@pipeline().parameters.TableName",
 										"type": "Expression"
-									}
+									},
+									"WatermarkColumn": "@pipeline().parameters.WatermarkColumn"
 								}
 							}
 						}

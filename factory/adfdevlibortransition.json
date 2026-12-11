@@ -1,0 +1,16 @@
+{
+	"name": "adfdevlibortransition",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3e1f8fcb-0d02-45cd-a042-79516af2a8e0",
+		"tenantId": "aef2932f-0358-4c9f-9593-7d03201f5619"
+	}
+}

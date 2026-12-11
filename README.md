@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Nitinspatidar
+- 👋 Hi, I’m Nitin patidar
 - 👀 I’m interested in data Engineering
 - 🌱 I’m currently learning Data Engineering
 - 💞️ I’m looking to collaborate on Reliable resource
